@@ -1,0 +1,6 @@
+@AiTradingBotAPI_HostAddress = http://localhost:5220
+
+GET {{AiTradingBotAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

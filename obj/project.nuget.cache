@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "xEkpmT84Llw=",
+  "success": true,
+  "projectFilePath": "/Users/gururaj/Applications/AiTradingBotAPI/AiTradingBotAPI.csproj",
+  "expectedPackageFiles": [
+    "/Users/gururaj/.nuget/packages/microsoft.aspnetcore.openapi/9.0.10/microsoft.aspnetcore.openapi.9.0.10.nupkg.sha512",
+    "/Users/gururaj/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
