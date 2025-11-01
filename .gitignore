@@ -1,0 +1,53 @@
+# Build output
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+
+# User-specific
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs and test results
+logs/
+*.log
+TestResults/
+
+# NuGet / packages
+packages/
+*.nupkg
+.nuget/
+
+# Publish output
+/publish/
+
+# Certificates, secrets and env
+*.pfx
+*.pem
+*.key
+secrets.json
+.env
+.env.*
+
+# Databases
+*.db
+*.sqlite
+*.db-shm
+*.db-wal
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml

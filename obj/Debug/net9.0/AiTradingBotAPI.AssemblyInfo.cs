@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AiTradingBotAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+369fa500beea1eb2629912c11892fe30df205194")]
 [assembly: System.Reflection.AssemblyProductAttribute("AiTradingBotAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AiTradingBotAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
